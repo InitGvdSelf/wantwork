@@ -1,0 +1,170 @@
+<resources>
+    <string name="app_name">WantWork</string>
+    
+    <!-- Auth -->
+    <string name="app_title">WANTWORK</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="log_in">Войти</string>
+    <string name="register">Регистрация</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="role_selection">Роль при регистрации</string>
+    <string name="candidate">Соискатель</string>
+    <string name="employer">Работодатель</string>
+    <string name="company">Компания</string>
+    
+    <!-- Validation errors -->
+    <string name="error_invalid_email">Введите корректный email</string>
+    <string name="error_password_min_length">Пароль минимум 4 символа</string>
+    <string name="error_passwords_not_match">Пароли не совпадают</string>
+    <string name="error_company_required">Укажите название компании</string>
+    
+    <!-- Vacancies -->
+    <string name="search_placeholder">Поиск: должность или компания</string>
+    <string name="clear">Очистить</string>
+    <string name="schedule_title">График работы</string>
+    <string name="schedule_5_2">5/2</string>
+    <string name="schedule_shift">Сменный</string>
+    <string name="schedule_flexible">Гибкий</string>
+    <string name="min_salary">Мин. зарплата, ₽</string>
+    <string name="min_salary_hint">Только цифры</string>
+    <string name="reset">Сбросить</string>
+    <string name="find">Найти</string>
+    <string name="error_prefix">Ошибка: %1$s</string>
+    <string name="retry">Повторить</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="search_hint">Печатай для локального фильтра или жми «Найти» для сети.</string>
+    <string name="salary_label">Зарплата: %1$s ₽</string>
+    <string name="schedule_label">График: %1$s</string>
+    <string name="respond_button">Откликнуться</string>
+    
+    <!-- Vacancy Detail -->
+    <string name="vacancy">Вакансия</string>
+    <string name="company_label">Компания: %1$s</string>
+    <string name="description_title">Описание:</string>
+    <string name="respond">Откликнуться</string>
+    
+    <!-- Postings -->
+    <string name="create_vacancy">Вакансию</string>
+    <string name="salary_short">З/п: %1$s ₽</string>
+    <string name="schedule_short">График: %1$s</string>
+    <string name="more_details">Подробнее</string>
+    <string name="no_vacancies_yet">У вас ещё нет вакансий. Нажмите \"Вакансию\", чтобы добавить.</string>
+    <string name="create_vacancy_first">Сначала создайте вакансию</string>
+    
+    <!-- Vacancy Create -->
+    <string name="new_vacancy">Новая вакансия</string>
+    <string name="position">Должность</string>
+    <string name="salary_field">Зарплата, ₽</string>
+    <string name="schedule_field">График (5/2, Гибкий…)</string>
+    <string name="vacancy_description">Описание вакансии</string>
+    <string name="create">Создать</string>
+    
+    <!-- Search History -->
+    <string name="search_history">История поиска</string>
+    <string name="clear_history">Очистить историю</string>
+    
+    <!-- Chats -->
+    <string name="time">Время</string>
+    
+    <!-- Chat -->
+    <string name="type_message">Введите сообщение…</string>
+    
+    <!-- Profile -->
+    <string name="user">Пользователь</string>
+    <string name="name">Имя</string>
+    <string name="my_resumes">Мои резюме</string>
+    <string name="no_resumes_yet">Пока нет резюме</string>
+    <string name="no_resumes_hint">Создайте первое резюме: должность, навыки, зарплата и опыт.</string>
+    <string name="add_resume">Добавить резюме</string>
+    <string name="add_more">Добавить ещё</string>
+    <string name="company_name">Название компании</string>
+    <string name="company_description">Описание</string>
+    <string name="description">Описание</string>
+    <string name="contacts">Контакты</string>
+    <string name="website">Сайт</string>
+    <string name="city">Город</string>
+    <string name="phone">Телефон</string>
+    <string name="hr_email">HR email</string>
+    <string name="employer_role">Employer — %1$s</string>
+    <string name="candidate_role">Candidate</string>
+    
+    <!-- Resume -->
+    <string name="resume">Резюме</string>
+    <string name="new_resume">Новое резюме</string>
+    <string name="edit_resume">Редактирование резюме</string>
+    <string name="desired_position">Желаемая должность</string>
+    <string name="desired_salary">Желаемая зарплата, ₽</string>
+    <string name="about_me">О себе</string>
+    <string name="skills">Навыки (через запятую)</string>
+    <string name="experience">Опыт</string>
+    <string name="education">Образование</string>
+    <string name="save">Сохранить</string>
+    <string name="not_found">Не найдено.</string>
+    <string name="candidate_name">Кандидат: %1$s</string>
+    <string name="desired_position_label">Желаемая должность: %1$s</string>
+    <string name="desired_salary_label">Желаемая зарплата: %1$s</string>
+    <string name="about_me_label">О себе:</string>
+    <string name="skills_label">Навыки:</string>
+    <string name="experience_label">Опыт:</string>
+    <string name="education_label">Образование:</string>
+    <string name="edit">Редактировать</string>
+    <string name="view">Просмотр</string>
+    <string name="no_resumes">Пока нет резюме.</string>
+    <string name="desired_salary_short">Желаемая зарплата: %1$s</string>
+    <string name="skills_short">Навыки: %1$s</string>
+    
+    <!-- Resume List -->
+    <string name="my_resumes_title">Мои резюме</string>
+    
+    <!-- Drawer -->
+    <string name="postings">Мои вакансии</string>
+    <string name="vacancies">Вакансии</string>
+    <string name="chats">Чаты</string>
+    <string name="profile">Профиль</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="version">Версия 0.1337</string>
+    <string name="guest">Гость</string>
+    
+    <!-- Top Bar -->
+    <string name="chat">Чат</string>
+    <string name="vacancy_title">Вакансия</string>
+    <string name="my_resumes_title_bar">Мои резюме</string>
+    <string name="resume_title_bar">Резюме</string>
+    <string name="new_resume_title">Новое резюме</string>
+    <string name="edit_resume_title">Редактирование резюме</string>
+    <string name="new_vacancy_title">Новая вакансия</string>
+    <string name="edit_vacancy">Редактирование вакансии</string>
+    <string name="edit_vacancy_title">Редактирование вакансии</string>
+    
+    <!-- Common -->
+    <string name="dash">—</string>
+    <string name="not_specified">Не указано</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error_network">Ошибка сети</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+    <string name="ok">OK</string>
+    
+    <!-- Logout -->
+    <string name="menu_logout">Выйти</string>
+    <string name="logout_success">Вы вышли из аккаунта</string>
+    <string name="position_default">Должность</string>
+    <string name="content_description_clear">Очистить</string>
+    <string name="content_description_back">Назад</string>
+    <string name="content_description_menu">Меню</string>
+    <string name="content_description_send">Отправить</string>
+    <string name="content_description_account">Аккаунт</string>
+    <string name="content_description_work">Работа</string>
+    <string name="content_description_add">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="no_resume_dialog_title">Нет резюме</string>
+    <string name="no_resume_dialog_message">Чтобы откликнуться, нужно создать резюме</string>
+    <string name="select_resume_title">Выберите резюме для отклика</string>
+    <string name="select_vacancy_for_respond">Выберите вакансию для отклика</string>
+    <string name="delete_resume_title">Удалить резюме?</string>
+    <string name="delete_resume_message">Это действие нельзя отменить. Резюме будет удалено навсегда.</string>
+    <string name="delete_vacancy_title">Удалить вакансию?</string>
+    <string name="delete_vacancy_message">Это действие нельзя отменить. Вакансия и все связанные отклики будут удалены.</string>
+    <string name="delete">Удалить</string>
+</resources>
